@@ -90,3 +90,7 @@ Generic payload for actions:
             'attributes': attributes
         }
     }     
+
+# Authentication through "SRP" (?)
+ - https://github.com/Tobiaswk/dartnissanconnect/blob/41a5eee9f7dbd04b0b2558ffaa73f0fd77c40fc7/lib/src/nissanconnect_vehicle.dart
+ - https://github.com/mitchellrj/kamereon-python/blob/146904802301aa0b0008e2bdb3a88ed10ff50acf/kamereon/kamereon.py
