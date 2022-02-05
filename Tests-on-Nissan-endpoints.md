@@ -126,6 +126,14 @@ YYYYMMDD if type = day
 
 ---> SECURITY ERROR
 
+```
+{
+    "status": "403",
+    "code": "security.access",
+    "detail": "Access is denied for this resource"
+}
+```
+
 ### /energy-unit-cost"
 
 Security error:
