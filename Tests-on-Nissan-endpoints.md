@@ -20,8 +20,63 @@ Tests on [Nissan endpoints[(https://gitlab.com/tobiaswkjeldsen/dartnissanconnect
 
 
 ### /actions/srp-initiates
+--> unknown error
+
+### /actions/srp-initiates , /actions/srp-sets
+
+Unknown error
+
+### actions/horn-lights
+
+```
+{
+    "data": {
+        "type": "HornLights",
+        "attributes": {
+            "action": "start",
+            "duration": 2,
+            "target": "horn"
+        }
+    }
+}
+```
+
+Security error:
+
+```
+{
+    "status": "403",
+    "code": "security.access",
+    "detail": "Access is denied for this resource"
+}
+```
 
 
+### /actions/engine-start
+```
+{
+    "data": {
+        "type": "EngineStart",
+        "attributes": {
+            "action": "start"
+
+        }
+    }
+}
+```
+
+Security error:
+
+```
+{
+    "status": "403",
+    "code": "security.access",
+    "detail": "Access is denied for this resource"
+}
+```
+
+
+-------------
 
 ## GET
 
@@ -86,55 +141,26 @@ Security error:
 }
 ```
 
-### /actions/srp-initiates , /actions/srp-sets
 
-Unknown error
 
-### actions/horn-lights
+
+### hvac-sessions?start=20211011&end=20211111&type=month
 
 ```
 {
-    "data": {
-        "type": "HornLights",
-        "attributes": {
-            "action": "start",
-            "duration": 2,
-            "target": "horn"
-        }
-    }
+    "status": "Not Implemented",
+    "code": "501",
+    "title": "Not supported Feature",
+    "detail": "This feature is not technically supported by this gateway"
 }
 ```
 
-Security error:
-
+### hvac-history?start=202110&end=202111&type=month
 ```
 {
-    "status": "403",
-    "code": "security.access",
-    "detail": "Access is denied for this resource"
-}
-```
-
-
-### /actions/engine-start
-```
-{
-    "data": {
-        "type": "EngineStart",
-        "attributes": {
-            "action": "start"
-
-        }
-    }
-}
-```
-
-Security error:
-
-```
-{
-    "status": "403",
-    "code": "security.access",
-    "detail": "Access is denied for this resource"
+    "status": "Not Implemented",
+    "code": "501",
+    "title": "Not supported Feature",
+    "detail": "This feature is not technically supported by this gateway"
 }
 ```
