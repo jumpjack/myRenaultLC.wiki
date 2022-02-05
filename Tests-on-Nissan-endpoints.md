@@ -1,4 +1,4 @@
-Tests on [Nissan endpoints[(https://gitlab.com/tobiaswkjeldsen/dartnissanconnect/-/issues/1):
+Tests on [Nissan endpoints](https://gitlab.com/tobiaswkjeldsen/dartnissanconnect/-/issues/1):
 
 ## POST
 
