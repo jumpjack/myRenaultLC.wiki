@@ -121,7 +121,7 @@ YYYYMMDD if type = day
 }
 ```
 
-### /energy-unit-cost"
+### /energy-unit-cost
 
 Security error:
 
@@ -133,8 +133,15 @@ Security error:
 }
 ```
 
+### /res-state
 
-
+```
+{
+    "status": "403",
+    "code": "security.access",
+    "detail": "Access is denied for this resource"
+}
+```
 
 ### hvac-sessions?start=20211011&end=20211111&type=month
 
