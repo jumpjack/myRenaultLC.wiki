@@ -92,19 +92,6 @@ Security error:
 ```
 
 
-### /pressure
-
-Security error:
-```
-{
-    "status": "502",
-    "code": "gateway.processing",
-    "title": "VNEXT",
-    "detail": "an internal error occured while processing request : 403 FORBIDDEN"
-}
-
-```
-
 ### /health-status
 
 Security error:
