@@ -2,7 +2,7 @@ Tests on [Nissan endpoints](https://gitlab.com/tobiaswkjeldsen/dartnissanconnect
 
 ## POST
 
-### actions/send-navigation# 
+### actions/send-navigation
 
 
 ```
