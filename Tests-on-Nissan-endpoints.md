@@ -19,9 +19,6 @@ Tests on [Nissan endpoints](https://gitlab.com/tobiaswkjeldsen/dartnissanconnect
 ---> SYNTAX ERROR
 
 
-### /actions/srp-initiates
---> unknown error
-
 ### /actions/srp-initiates , /actions/srp-sets
 
 Unknown error
