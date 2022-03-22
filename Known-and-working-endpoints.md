@@ -93,7 +93,7 @@ Generic payload for actions:
     }     
 
 # Authentication through "SRP" ([Secure Remote Password](https://en.wikipedia.org/wiki/Secure_Remote_Password_protocol))
- - https://gitlab.com/tobiaswkjeldsen/dartnissanconnect
+ - https://gitlab.com/tobiaswkjeldsen/dartnissanconnect (Discussion : [https://gitlab.com/tobiaswkjeldsen/dartnissanconnect/-/issues/1#note_877133572](https://gitlab.com/tobiaswkjeldsen/dartnissanconnect/-/issues/1#note_877133572) )
  - https://github.com/Tobiaswk/dartnissanconnect/blob/41a5eee9f7dbd04b0b2558ffaa73f0fd77c40fc7/lib/src/nissanconnect_vehicle.dart
  - https://github.com/mitchellrj/kamereon-python/blob/146904802301aa0b0008e2bdb3a88ed10ff50acf/kamereon/kamereon.py
  - https://github.com/wobniarin/HEMS_API/blob/4ee1d9e3df2b33d6fd72d7bf089999c4be364275/HEMS_API/nissanapi.py
