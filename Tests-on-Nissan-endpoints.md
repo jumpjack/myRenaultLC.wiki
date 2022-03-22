@@ -94,6 +94,8 @@ Security error:
 
 ### /health-status
 
+On Renault Captur PHEV:
+
 Security error:
 ```
 {
@@ -105,11 +107,51 @@ Security error:
 
 ```
 
+On Zoe50:
+
+```
+    "data": {
+        "type": "TECHNICAL",
+        "messages": [
+            {
+                "code": "err.tech.wired.unknown-error",
+                "message": "An unknown error happened"
+            }
+        ],
+        "errors": [
+            {
+                "errorCode": "err.tech.wired.unknown-error",
+                "errorMessage": "An unknown error happened"
+            }
+        ],
+        "error_reference": "TECHNICAL"
+    },
+    "status": 500,
+    "statusText": ""
+``` 
+
 ### trip-history?start=202110&end=202111&type=month
 
 Start/End:
 YYYYMM if type=month
 YYYYMMDD if type = day
+
+---> SECURITY ERROR
+
+```
+{
+    "status": "403",
+    "code": "security.access",
+    "detail": "Access is denied for this resource"
+}
+```
+
+### trips?start=202110&end=202111&type=month
+
+Start/End:
+
+YYYYMMDD for both types (day and month)
+
 
 ---> SECURITY ERROR
 
