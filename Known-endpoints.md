@@ -9,6 +9,7 @@ An "endpoint" is a command you can send to your car; there are two types of comm
 ## Not working
  - lock-status
  - trip-history
+ - trips
  - energy-unit-cost
 
 # Actions commands (see PAYLOADS/HADERS section)
