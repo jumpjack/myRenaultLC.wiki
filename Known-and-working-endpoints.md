@@ -1,16 +1,21 @@
 An "endpoint" is a command you can send to your car; there are two types of commands, for reading and for performing actions.
 
 # Reading commands
+
 ## Working on Renault Captur Plugin e-tech
  - cockpit
  - battery-status
  - location
  - hvac-status
+
 ## Not working
  - lock-status
  - trip-history
  - trips
  - energy-unit-cost
+ - notification-settings
+ - open-close-status
+ - battery-inhibition-status
 
 # Actions commands (see PAYLOADS/HADERS section)
 ## Working on Renault Captur Plugin e-tech
@@ -22,7 +27,7 @@ An "endpoint" is a command you can send to your car; there are two types of comm
  - actions/charging-start
  - actions/hvac-start
 ## Not working
- - actions/refresh-lock-status
+ - actions/refresh-lock-status  (doors locking)
  - actions/lock-unlock
  - actions/horn-lights
 ### Additional authentication for specific endpoints?
