@@ -106,6 +106,35 @@ Ore use this url to retrieve all notifications:
 
 https://api-wired-prod-1-euw1.wrd-aws.com/commerce/v1/persons/PERSONID/notifications/
 
+In case of empty response, repeat call until you get the response.
+
+Example response for HVAC start:
+
+```
+[{
+    "notificationId": "d47296c9-6ab6-4192-9db1-4712010538fb",
+    "notifDate": "2022-04-28T14:36:17",
+    "vin": "XXXXXXXXXXXXXXXX",
+    "personId": "XXXXXXXXXXXXXXXX",
+    "kmrUserId": "XXXXXXXXXXXXXXXX",
+    "actionType": "COMMAND_RESPONSE",
+    "commandResponse": {
+        "status": "PENDING"
+    },
+    "commandType": "HVAC_START"
+}, {
+    "notificationId": "XXXXXXXXXXXXXXXX",
+    "notifDate": "2022-04-28T14:36:24",
+    "vin": "XXXXXXXXXXXXXXXX",
+    "personId": "XXXXXXXXXXXXXXXX",
+    "kmrUserId": "XXXXXXXXXXXXXXXX",
+    "actionType": "COMMAND_RESPONSE",
+    "commandResponse": {
+        "status": "COMPLETED"
+    },
+    "commandType": "HVAC_START"
+}]
+```
 
 
 # Authentication through "SRP" ([Secure Remote Password](https://en.wikipedia.org/wiki/Secure_Remote_Password_protocol))
