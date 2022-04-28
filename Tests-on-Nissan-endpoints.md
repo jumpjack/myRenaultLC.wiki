@@ -95,6 +95,17 @@ Security error:
 }
 ```
 
+[Hints](https://gitlab.com/tobiaswkjeldsen/dartnissanconnect/-/blob/master/lib/src/nissanconnect_lock_status.dart)for target:
+
+```
+    this.doorFrontLeft = _lockStatus(recs['doorStatusFrontLeft']);
+    this.doorFrontRight = _lockStatus(recs['doorStatusFrontRight']);
+    this.doorRearRight = _lockStatus(recs['doorStatusRearLeft']);
+    this.doorRearLeft = _lockStatus(recs['doorStatusRearRight']);
+    this.doorHatch = _lockStatus(recs['hatchStatus']);
+    this.locked = _lockStatus(recs['lockStatus']);
+```
+
 Access denied:
 
 ```
