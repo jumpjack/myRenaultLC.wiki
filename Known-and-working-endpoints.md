@@ -97,6 +97,17 @@ Generic payload for actions:
         }
     }     
 
+# Reading command results
+After a command is sent, the server sends back a response containing an "id"; append such id to following url (POST) to get details on command execution status:
+
+https://api-wired-prod-1-euw1.wrd-aws.com/commerce/v1/persons/PERSONID/notifications/kmr?country=IT&notificationId=NOTIFICATION_ID
+
+Ore use this url to retrieve all notifications:
+
+https://api-wired-prod-1-euw1.wrd-aws.com/commerce/v1/persons/PERSONID/notifications/
+
+
+
 # Authentication through "SRP" ([Secure Remote Password](https://en.wikipedia.org/wiki/Secure_Remote_Password_protocol))
  - https://gitlab.com/tobiaswkjeldsen/dartnissanconnect (Discussion : [https://gitlab.com/tobiaswkjeldsen/dartnissanconnect/-/issues/1#note_877133572](https://gitlab.com/tobiaswkjeldsen/dartnissanconnect/-/issues/1#note_877133572) )
  - https://github.com/Tobiaswk/dartnissanconnect/blob/41a5eee9f7dbd04b0b2558ffaa73f0fd77c40fc7/lib/src/nissanconnect_vehicle.dart
