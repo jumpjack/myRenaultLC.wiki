@@ -10,13 +10,21 @@ Tests on [Nissan endpoints](https://gitlab.com/tobiaswkjeldsen/dartnissanconnect
     "data": {
         "type": "SendNavigation",
         "attributes": {
-"destinations" : ???,
-"downloadTrafficInfo" : ???
+            "downloadTrafficInfo": false, // true/false or 0/1
+            "destinations": [ // Server note: "size must be between 1 and 5"
+                {
+                    "id": 1,  // Server note: "must be between 1 and 5"
+                    "latitude": 42,
+                    "longitude": 12,
+                    "calculationCondition": 0  //  (Server notes: "must be between 0 and 3") (Probably "shorter", "faster", "eco",...)
+                }
+            ]
+            }
         }
     }
 }
 ```
----> SYNTAX ERROR
+
 
 
 ### /actions/srp-initiates , /actions/srp-sets
