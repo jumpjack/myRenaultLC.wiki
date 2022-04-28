@@ -72,10 +72,48 @@ Security error:
 }
 ```
 
+### actions/open-close
+
+```
+{
+    "data": {
+        "type": "OpenClose",
+        "attributes": { 
+            "target" : 1 ,  //   0 or 1  allowed (???)
+            "action" : "open"
+        }
+
+    }
+}
+```
+
+Access denied:
+
+```
+{
+    "status": "403",
+    "code": "security.access",
+    "detail": "Access is denied for this resource"
+}
+```
 
 -------------
 
 ## GET
+
+### /open-close-status
+
+
+Not implemented:
+
+```
+{
+    "status": "Not Implemented",
+    "code": "501",
+    "title": "Not supported Feature",
+    "detail": "This feature is not technically supported by this gateway"
+}
+```
 
 ### /pressure
 
