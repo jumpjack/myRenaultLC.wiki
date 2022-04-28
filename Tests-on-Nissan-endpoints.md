@@ -97,6 +97,11 @@ Security error:
 
 [Hints](https://gitlab.com/tobiaswkjeldsen/dartnissanconnect/-/blob/master/lib/src/nissanconnect_lock_status.dart)for target:
 
+Other [hints](https://gitlab.com/tobiaswkjeldsen/dartnissanconnect/-/blob/master/lib/src/nissanconnect_vehicle.dart):
+
+- "driver_s_door"
+- "doors_hatch"
+
 ```
     this.doorFrontLeft = _lockStatus(recs['doorStatusFrontLeft']);
     this.doorFrontRight = _lockStatus(recs['doorStatusFrontRight']);
